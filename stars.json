@@ -19,15 +19,15 @@
   },
   {
     "full_name": "intel/cpp-baremetal-senders-and-receivers",
-    "stargazers_count": 334,
+    "stargazers_count": 335,
     "open_issues_count": 7,
     "forks_count": 21
   },
   {
     "full_name": "duckdb/duckdb",
-    "stargazers_count": 43406,
-    "open_issues_count": 1294,
-    "forks_count": 4209
+    "stargazers_count": 43576,
+    "open_issues_count": 1364,
+    "forks_count": 4228
   },
   {
     "full_name": "alliecatowo/allie-cat-keeb-vial",
@@ -37,8 +37,8 @@
   },
   {
     "full_name": "srwi/keypeek",
-    "stargazers_count": 216,
-    "open_issues_count": 14,
+    "stargazers_count": 217,
+    "open_issues_count": 13,
     "forks_count": 41
   },
   {
@@ -49,9 +49,9 @@
   },
   {
     "full_name": "braindefender/KLP-Lame-Keycaps",
-    "stargazers_count": 2355,
+    "stargazers_count": 2361,
     "open_issues_count": 10,
-    "forks_count": 191
+    "forks_count": 192
   },
   {
     "full_name": "teaxyz/chai",
@@ -73,9 +73,9 @@
   },
   {
     "full_name": "bitol-io/open-data-contract-standard",
-    "stargazers_count": 1253,
-    "open_issues_count": 16,
-    "forks_count": 106
+    "stargazers_count": 1259,
+    "open_issues_count": 21,
+    "forks_count": 109
   },
   {
     "full_name": "Erioldoesdesign/opendesign",
@@ -103,9 +103,9 @@
   },
   {
     "full_name": "jopohl/urh",
-    "stargazers_count": 12621,
+    "stargazers_count": 12635,
     "open_issues_count": 58,
-    "forks_count": 1068
+    "forks_count": 1081
   },
   {
     "full_name": "pelican-plugins/avatar",
@@ -139,9 +139,9 @@
   },
   {
     "full_name": "terminusdb/terminusdb",
-    "stargazers_count": 3494,
-    "open_issues_count": 6,
-    "forks_count": 158
+    "stargazers_count": 3500,
+    "open_issues_count": 8,
+    "forks_count": 159
   },
   {
     "full_name": "randaller/cnn-rtlsdr",
@@ -157,9 +157,9 @@
   },
   {
     "full_name": "daniestevez/gr-satellites",
-    "stargazers_count": 1003,
+    "stargazers_count": 1004,
     "open_issues_count": 26,
-    "forks_count": 216
+    "forks_count": 217
   },
   {
     "full_name": "osh/gr-pyqt",
@@ -175,7 +175,7 @@
   },
   {
     "full_name": "duggabe/gr-morse-code-gen",
-    "stargazers_count": 57,
+    "stargazers_count": 58,
     "open_issues_count": 0,
     "forks_count": 10
   }
